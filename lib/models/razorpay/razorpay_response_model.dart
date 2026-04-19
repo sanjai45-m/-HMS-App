@@ -1,0 +1,17 @@
+class RazorpayResponseModel{
+  final String razorpayOrderId;
+  final String razorpayPaymentId;
+  final String razorpaySignature;
+
+  RazorpayResponseModel({required this.razorpayOrderId,required this.razorpayPaymentId,
+    required this.razorpaySignature,});
+
+  Map<String, dynamic> toJson() {
+    return {
+      "razorpayOrderId": razorpayOrderId,
+      "razorpayPaymentId": razorpayPaymentId,
+      "razorpaySignature": razorpaySignature,
+    };
+  }
+}
+
